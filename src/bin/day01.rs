@@ -40,4 +40,12 @@ fn main() {
 
     println!("{}", solution);
     
+    println!("2nd Solution");
+
+    sorted_results.reverse();
+
+    let solution2: i128 = (sorted_results.get(0).unwrap().0 * sorted_results.get(1).unwrap().0 * sorted_results.get(2).unwrap().0).into();
+
+        println!("{}", solution2);
+
 } 
